@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tay ❤️</title>
+<style>
+  :root {
+    --pink: #ff4f87;
+    --deep: #2a1020;
+    --cream: #fff7f9;
+    --rose: #ffd8e4;
+    --gold: #d8a84e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background:
+      radial-gradient(circle at top left, rgba(255,79,135,.18), transparent 34%),
+      linear-gradient(145deg, #fff7f9 0%, #ffe8ef 55%, #fff9f5 100%);
+    color: var(--deep);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .app {
+    width: min(92vw, 680px);
+    margin: 0 auto;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 28px 0;
+  }
+  .card {
+    width: 100%;
+    background: rgba(255,255,255,.86);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 28px;
+    box-shadow: 0 24px 80px rgba(85, 29, 54, .16);
+    padding: clamp(26px, 6vw, 52px);
+    text-align: center;
+    animation: rise .65s ease both;
+  }
+  .hidden { display: none; }
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--pink);
+    margin-bottom: 12px;
+  }
+  h1, h2 { margin: 0 0 14px; line-height: 1.05; }
+  h1 { font-size: clamp(42px, 11vw, 72px); }
+  h2 { font-size: clamp(32px, 8vw, 54px); }
+  p {
+    font-size: clamp(17px, 4.2vw, 20px);
+    line-height: 1.6;
+    margin: 12px 0 24px;
+  }
+  .heart {
+    font-size: 64px;
+    display: inline-block;
+    animation: pulse 1.4s infinite;
+    filter: drop-shadow(0 8px 12px rgba(255,79,135,.25));
+  }
+  .btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 22px;
+  }
+  button {
+    border: 0;
+    border-radius: 999px;
+    padding: 15px 25px;
+    min-width: 150px;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  button:hover { transform: translateY(-2px) scale(1.02); }
+  .primary {
+    color: #fff;
+    background: linear-gradient(135deg, var(--pink), #f02f70);
+    box-shadow: 0 12px 28px rgba(240,47,112,.28);
+  }
+  .secondary {
+    color: var(--deep);
+    background: var(--rose);
+  }
+  .reason-grid {
+    display: grid;
+    gap: 12px;
+    margin: 24px 0;
+    text-align: left;
+  }
+  .reason {
+    background: #fff;
+    border-radius: 18px;
+    padding: 16px 18px;
+    border: 1px solid #ffe0e9;
+    box-shadow: 0 8px 24px rgba(74, 28, 48, .06);
+  }
+  .reason strong { color: var(--pink); }
+  .quiz {
+    display: grid;
+    gap: 12px;
+    margin-top: 22px;
+  }
+  .quiz button {
+    width: 100%;
+    background: white;
+    border: 2px solid #ffd4e1;
+    color: var(--deep);
+  }
+  .small {
+    font-size: 14px;
+    opacity: .68;
+    margin-top: 18px;
+  }
+  #noBtn { position: relative; }
+  .final-line {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    color: #7b3654;
+  }
+  .signature {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    margin-top: 20px;
+  }
+  .confetti {
+    position: fixed;
+    width: 10px;
+    height: 16px;
+    top: -20px;
+    pointer-events: none;
+    animation: fall linear forwards;
+    z-index: 9999;
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px) scale(.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+  }
+  @keyframes fall {
+    to { transform: translateY(115vh) rotate(720deg); opacity: .9; }
+  }
+</style>
+</head>
+<body>
+<main class="app">
+
+  <section class="card" id="screen1">
+    <div class="eyebrow">A special message for Tay</div>
+    <div class="heart">💌</div>
+    <h1>Hey, beautiful.</h1>
+    <p>I made something just for you. Take your time and follow the hearts.</p>
+    <button class="primary" onclick="showScreen(2)">Open My Heart ❤️</button>
+  </section>
+
+  <section class="card hidden" id="screen2">
+    <div class="eyebrow">Why you?</div>
+    <h2>Because you feel different.</h2>
+    <div class="reason-grid">
+      <div class="reason"><strong>01.</strong> You bring peace, laughter, and something real into my life.</div>
+      <div class="reason"><strong>02.</strong> I admire your heart, your faith, and the woman you are becoming.</div>
+      <div class="reason"><strong>03.</strong> Even with the distance, choosing you has never felt like a burden.</div>
+      <div class="reason"><strong>04.</strong> I do not just want moments with you. I want to build memories, grow together, and be intentional about us.</div>
+    </div>
+    <button class="primary" onclick="showScreen(3)">Keep Going ✨</button>
+  </section>
+
+  <section class="card hidden" id="screen3">
+    <div class="eyebrow">One quick question</div>
+    <h2>What do you think this is leading to?</h2>
+    <div class="quiz">
+      <button onclick="quizAnswer(false)">A surprise vacation</button>
+      <button onclick="quizAnswer(false)">Another one of Dre’s wild ideas</button>
+      <button onclick="quizAnswer(true)">Something from the heart ❤️</button>
+    </div>
+    <p class="small" id="quizMessage">Choose carefully 👀</p>
+  </section>
+
+  <section class="card hidden" id="screen4">
+    <div class="eyebrow">The real reason you are here</div>
+    <h2>Tay…</h2>
+    <p class="final-line">I want to love you with intention, grow with you, pray with you, laugh with you, and keep choosing you.</p>
+    <h2>Will you be my girlfriend? ❤️</h2>
+    <div class="btns">
+      <button class="primary" onclick="sayYes()">YES, absolutely! 💕</button>
+      <button class="secondary" id="noBtn" onmouseover="moveNo()" onclick="moveNo()">No</button>
+    </div>
+    <p class="small">The “No” button is acting a little shy.</p>
+  </section>
+
+  <section class="card hidden" id="screen5">
+    <div class="heart">💖</div>
+    <div class="eyebrow">Officially us</div>
+    <h1>She said YES!</h1>
+    <p>Tay, thank you for trusting me with your heart. I promise to be intentional, consistent, and honest as we build something real together.</p>
+    <p class="final-line">This is only the beginning of our story.</p>
+    <div class="signature">Love,<br><strong>Dre</strong> ❤️</div>
+  </section>
+
+</main>
+
+<script>
+function showScreen(n) {
+  document.querySelectorAll('.card').forEach(el => el.classList.add('hidden'));
+  const next = document.getElementById('screen' + n);
+  next.classList.remove('hidden');
+  next.style.animation = 'none';
+  next.offsetHeight;
+  next.style.animation = '';
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function quizAnswer(correct) {
+  const message = document.getElementById('quizMessage');
+  if (correct) {
+    message.textContent = "You know me too well. One more step…";
+    setTimeout(() => showScreen(4), 900);
+  } else {
+    message.textContent = "Good guess… but this is even more special. Try again ❤️";
+  }
+}
+
+function moveNo() {
+  const btn = document.getElementById('noBtn');
+  const x = Math.floor(Math.random() * 180) - 90;
+  const y = Math.floor(Math.random() * 100) - 50;
+  btn.style.transform = `translate(${x}px, ${y}px)`;
+}
+
+function sayYes() {
+  showScreen(5);
+  createConfetti();
+}
+
+function createConfetti() {
+  const symbols = ['💗','❤️','✨','💕','💖'];
+  for (let i = 0; i < 80; i++) {
+    const piece = document.createElement('div');
+    piece.className = 'confetti';
+    piece.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    piece.style.left = Math.random() * 100 + 'vw';
+    piece.style.fontSize = (12 + Math.random() * 18) + 'px';
+    piece.style.animationDuration = (2.8 + Math.random() * 3) + 's';
+    piece.style.animationDelay = (Math.random() * .9) + 's';
+    document.body.appendChild(piece);
+    setTimeout(() => piece.remove(), 7000);
+  }
+}
+</script>
+</body>
+</html>
