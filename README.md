@@ -1,5 +1,22 @@
-# AJ & Tay — Cancún Escape 2026
+# AJ & Tay — Girlfriend Appreciation Day
 
-Upload `index.html` to a public GitHub repository.
+This is a GitHub Pages-ready website.
 
-Then open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save.
+## Upload with the GitHub app or website
+
+1. Create a new **public repository**.
+2. Upload these items to the root of the repository:
+   - `index.html`
+   - `style.css`
+   - `script.js`
+   - the entire `assets` folder
+3. Open **Settings → Pages**.
+4. Choose **Deploy from a branch**.
+5. Select the `main` branch and `/ (root)`.
+6. Save.
+
+Your site will appear at:
+
+`https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`
+
+Do not rename the `assets` folder or the photo files unless you also update the paths in `index.html` and `script.js`.
